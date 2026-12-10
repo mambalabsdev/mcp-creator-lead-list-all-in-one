@@ -1,0 +1,47 @@
+{
+  "name": "mamba-creator-lead-list-all-in-one",
+  "displayName": "Influencer Lead List Builder",
+  "version": "1.2.1",
+  "description": "Keywords or handles in, a finished influencer lead list with contact details out.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/creator-lead-list-all-in-one",
+  "repository": "https://github.com/mambalabsdev/mcp-creator-lead-list-all-in-one",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "influencer-marketing",
+    "lead-generation",
+    "creator-economy",
+    "apify",
+    "clay"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/creator-lead-list-all-in-one",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-creator-lead-list-all-in-one/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-creator-lead-list-all-in-one": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-creator-lead-list-all-in-one@1.2.1"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}

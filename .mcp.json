@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-creator-lead-list-all-in-one"
+        "@mambalabsdev/mcp-creator-lead-list-all-in-one@1.2.1"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
