@@ -6,7 +6,7 @@
 
 MCP server for the Mamba Labs [Influencer Lead List Builder](https://apify.com/mambalabs/creator-lead-list-all-in-one) actor on Apify.
 
-Discovery, the profile read, and the link check in one run, on one flat row per creator.
+Discovery, the profile read, and the link check in one run, on one flat row per creator. Each row also carries `best_contact`, `best_contact_type`, and a 0 to 100 `lead_score`.
 
 ## Install
 
